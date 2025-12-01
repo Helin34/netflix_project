@@ -1,5 +1,5 @@
 # 🎬 Netflix Clone – React + TMDB API  
-> Modern arayüzlü, gerçek zamanlı film verileri kullanan bir Netflix projesi yaptım.
+> Modern arayüzlü, gerçek zamanlı film verileri kullanan bir Netflix projesi geliştirdim.
 
 
 ---
